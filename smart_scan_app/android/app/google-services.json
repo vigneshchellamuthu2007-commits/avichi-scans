@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "336128771623",
+    "project_id": "avichi-scans",
+    "storage_bucket": "avichi-scans.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336128771623:android:cd7f69701350e1ecbd7002",
+        "android_client_info": {
+          "package_name": "com.example.smart_scan_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "336128771623-bvjmpubr23a60hrmi696u5g5t7g34pi5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_scan_app",
+            "certificate_hash": "3AD40FD2624FF591EBB432131FECEAEADEbc8dfd"
+          }
+        },
+        {
+          "client_id": "336128771623-eap4u5mh49u784o9cip5lq2i6293mtnv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwp8_jndUvzqB3KWkingYB9-zOFGMpPAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "336128771623-eap4u5mh49u784o9cip5lq2i6293mtnv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
